@@ -197,7 +197,7 @@ export default function Home() {
           <div className="absolute inset-0 bg-gradient-to-r from-blue-500 to-purple-500 rounded-full blur-3xl opacity-30 animate-pulse"></div>
           <div className="relative w-64 h-64 md:w-80 md:h-80 rounded-full overflow-hidden border-4 border-blue-500/30">
             <div className="w-full h-full bg-gradient-to-br from-blue-500/20 to-purple-500/20">
-              <img src="./images/comeng.jpg" alt="" />
+              <img src="./images/comeng.jpeg" alt="ayu" />
             </div>
           </div>
         </div>
